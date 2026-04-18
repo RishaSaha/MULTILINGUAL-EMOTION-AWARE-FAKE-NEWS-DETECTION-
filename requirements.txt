@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+scikit-learn
+nltk
+vaderSentiment
+langdetect
+deep-translator
